@@ -801,7 +801,7 @@ matf32_mul(const matf32_t* p_srca, const matf32_t* p_srcb, matf32_t* p_dst)
     float* data_c = p_dst->p_data;
 
     // Original loop, before changes
-    /*for (uint16_t i = 0; i < p_srca->num_rows; i++)
+    for (uint16_t i = 0; i < p_srca->num_rows; i++)
     {
         // Then we go through every column of b
         for (uint16_t j = 0; j < p_srcb->num_cols; j++)
@@ -819,7 +819,7 @@ matf32_mul(const matf32_t* p_srca, const matf32_t* p_srcb, matf32_t* p_dst)
             }
             data_c++;
         }
-    }*/
+    }
 
     // Version 2: Saving the dimensions beforehand to avoid reading them in the loop (slower than the original)
     /*uint16_t a_rows = p_srca->num_rows;
@@ -873,7 +873,7 @@ matf32_mul(const matf32_t* p_srca, const matf32_t* p_srcb, matf32_t* p_dst)
     }*/
 
     // Version 4 (local accumulator to avoid reading and rewriting data_c every loop)
-    float sum = 0;
+    /*float sum = 0;
     for (uint16_t i = 0; i < p_srca->num_rows; i++)
     {
         // Then we go through every column of b
@@ -893,7 +893,7 @@ matf32_mul(const matf32_t* p_srca, const matf32_t* p_srcb, matf32_t* p_dst)
             *data_c = sum;
             data_c++;
         }
-    }
+    }*/
 
     return MATH_SUCCESS;
 }

@@ -19,11 +19,11 @@ LIB_FILES = matf32 linsolve quadprog robotat_control robotat_robotics
 TEST_FILES = matf32_test linsolve_test_residual_error linsolve_test_forward_error quadprog_qp_test quadprog_sqp_test control_pid_test control_lti_sys_test control_nonlin_sys_test control_kalman_filter_test control_mpc_test robotics_test
 TEST_RUN = matf32_test linsolve_test_forward_error linsolve_test_residual_error
 
-AR := ar
+AR = ar
 AR_ARM = arm-none-eabi-ar
-CC := gcc
+CC = gcc
 CC_ARM = arm-none-eabi-gcc
-OPT := O2
+OPT = O2
 
 OBJS = $(LIB_FILES:%=$(BUILD_DIR)/%.o)
 SO_OBJS = $(LIB_FILES:%=$(SO_BUILD)/%.o)

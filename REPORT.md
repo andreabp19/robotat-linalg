@@ -149,14 +149,14 @@ I used the cycle counter, as in the previous task, to measure the execution time
 
 *All RAM results are presented in bytes.
 ```
-Routine           RAM (-Os)    RAM (-O2)   RAM (-O3)
+Routine           RAM (-O0)    RAM (-O2)   RAM (-O3)
 matf32_mul           262         192         232                  
 linsolve_method      620         412         400
 ```
 
 *Maximum measured execution time, all values reported in cycles.
 ```
-Routine          Dimension     Time (-Os)   Time (-O2)    Time (-O3)
+Routine          Dimension     Time (-O0)   Time (-O2)    Time (-O3)
 matf32_mul         3 x 3          4,191          733           702
 matf32_mul         6 x 6         15,985        3,359         3,287
 matf32_mul         10x10         67,692       13,330        13,282
