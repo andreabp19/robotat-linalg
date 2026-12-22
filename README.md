@@ -57,6 +57,8 @@ For robotics algorithms, based on MATLAB Robotics Toolbox by Peter Corke, adapti
 * Rotation matrices
 * Quaternion operations
 
-# History and development
+## Resources
 
-This project is based on both CControl of Daniel Martensson (https://github.com/DanielMartensson/CControl) and on the previous version of Robotat Linalg (https://github.com/danielp96/robotat-linalg). The Robotat Robotics library is based on MATLAB Robotics Toolbox of Peter Corke (https://github.com/petercorke/spatialmath-matlab).
+* [Official Website](https://andreabp19.github.io/robotat-linalg/)
+* [User Guide](https://andreabp19.github.io/robotat-linalg/user_guide/user_guide.html) 
+* [Online Documentation](https://andreabp19.github.io/robotat-linalg/docs/html/index.html)
